@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- "Today" button next to the Last used and First used date inputs on the spool edit form (#175).
+
 ## [3.0.1] - 2026-11-24
 
 ### Fixed

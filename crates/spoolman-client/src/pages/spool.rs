@@ -1601,6 +1601,11 @@ pub fn SpoolEdit() -> impl IntoView {
                     <input type="date"
                         prop:value=move || last_used.get()
                         on:input=move |ev| last_used.set(event_target_value(&ev)) />
+                    <button type="button" class="btn" title="Set to today"
+                        on:click=move |_| {
+                            last_used_was_none.set(false);
+                            last_used.set(Utc::now().format("%Y-%m-%d").to_string());
+                        }>"Today"</button>
                 </label>
                 <label>
                     "Comment"
@@ -1679,6 +1684,11 @@ pub fn SpoolEdit() -> impl IntoView {
                     <input type="date"
                         prop:value=move || first_used.get()
                         on:input=move |ev| first_used.set(event_target_value(&ev)) />
+                    <button type="button" class="btn" title="Set to today"
+                        on:click=move |_| {
+                            first_used_was_none.set(false);
+                            first_used.set(Utc::now().format("%Y-%m-%d").to_string());
+                        }>"Today"</button>
                 </label>
                 <label>
                     "Registered"

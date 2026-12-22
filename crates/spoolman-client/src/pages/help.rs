@@ -18,6 +18,12 @@ pub fn HelpPage() -> impl IntoView {
                    "Spoolman calculates how much filament has been used and how much remains."</p>
             </section>
             <section>
+                <h2>"Totals and statistics"</h2>
+                <p>"The last line of the spool table sums the remaining filament and averages the price per kg "
+                   "of all spools matching the filters, across all pages. The Statistics page shows the same values "
+                   "for the whole inventory and per material, separately for current and archived spools."</p>
+            </section>
+            <section>
                 <h2>"Data file"</h2>
                 <p>"All data is stored in "<code>"spoolman.json"</code>" in the platform data directory. "
                    "The path is shown at "<code>"/api/v1/info"</code>" (open this URL directly in a new tab — "

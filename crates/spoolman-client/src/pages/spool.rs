@@ -6,7 +6,7 @@ use wasm_bindgen::JsCast;
 use spoolman_types::{
     models::{Rgba, SurfaceFinish},
     requests::{CreateSpool, UpdateSpool},
-    responses::SpoolResponse,
+    responses::{summarize, SpoolResponse},
 };
 
 use crate::{
@@ -933,6 +933,21 @@ pub fn SpoolList(mode: ViewMode) -> impl IntoView {
                             page_items().into_iter().map(&spool_row).collect_view().into_any()
                         }}
                     </tbody>
+                    <tfoot>
+                        {move || {
+                            let (rem, ppg) = summarize(&filtered());
+                            view! {
+                                <tr>
+                                    <td colspan="3">"Total / average"</td>
+                                    <td class="num">{format::format_weight(rem)}</td>
+                                    <td class="num">{ppg
+                                        .map(|p| format::format_currency(p as f64, &cur_sym.0.get()))
+                                        .unwrap_or_else(|| "—".into())}</td>
+                                    <td colspan="3"></td>
+                                </tr>
+                            }
+                        }}
+                    </tfoot>
                 </table>
                 <Pagination page=ts.page page_size=ts.page_size total=total />
                 }.into_any() }}

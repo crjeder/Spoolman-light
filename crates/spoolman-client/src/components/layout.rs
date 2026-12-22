@@ -82,6 +82,7 @@ fn Sidebar(menu_open: RwSignal<bool>) -> impl IntoView {
                 <li class=move || if color_active() { "active" } else { "" }><A href="/colors">"Color"</A></li>
                 <li><A href="/filaments">"Filaments"</A></li>
                 <li><A href="/locations">"Locations"</A></li>
+                <li><A href="/statistics">"Statistics"</A></li>
                 <li><A href="/settings">"Settings"</A></li>
                 <li><A href="/help">"Help"</A></li>
             </ul>

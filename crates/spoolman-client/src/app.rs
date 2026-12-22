@@ -9,6 +9,7 @@ use crate::{
         location::LocationList,
         settings::SettingsPage,
         spool::{SpoolCreate, SpoolEdit, SpoolList, SpoolShow},
+        statistics::StatisticsPage,
     },
     state::{ColorAlgorithm, ColorDistanceAlgorithm, ColorThresholds, CurrencySymbol, DateFormat, DefaultView, DiameterSettings, TimeFormat, ViewMode},
     utils::color::default_threshold_for,
@@ -132,6 +133,7 @@ pub fn App() -> impl IntoView {
                     <Route path=path!("/filaments/:id")      view=FilamentShow />
                     <Route path=path!("/filaments/:id/edit") view=FilamentEdit />
                     <Route path=path!("/locations")          view=LocationList />
+                    <Route path=path!("/statistics")         view=StatisticsPage />
                     <Route path=path!("/settings")           view=SettingsPage />
                     <Route path=path!("/help")               view=HelpPage />
                 </Routes>

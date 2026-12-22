@@ -7,7 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.0] - 2026-12-22
+
 ### Added
+- Summary line at the bottom of the spool table: total remaining filament and average price/kg of all spools matching the filters.
+- Statistics page with the same values overall and per material, for current or archived spools.
 - "Today" button next to the Last used and First used date inputs on the spool edit form (#175).
 
 ## [3.0.1] - 2026-11-24

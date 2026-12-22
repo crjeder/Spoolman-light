@@ -2530,7 +2530,7 @@ dependencies = [
 
 [[package]]
 name = "spoolman-client"
-version = "3.0.1"
+version = "3.1.0"
 dependencies = [
  "chrono",
  "console_error_panic_hook",
@@ -2551,7 +2551,7 @@ dependencies = [
 
 [[package]]
 name = "spoolman-server"
-version = "3.0.1"
+version = "3.1.0"
 dependencies = [
  "axum",
  "chrono",
@@ -2573,7 +2573,7 @@ dependencies = [
 
 [[package]]
 name = "spoolman-types"
-version = "3.0.1"
+version = "3.1.0"
 dependencies = [
  "chrono",
  "serde",
